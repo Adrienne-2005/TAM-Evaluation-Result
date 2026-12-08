@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 
-def users(tam):
+def participants(tam):
     user_count = tam['type'].value_counts()
     user_labels = [f"{types}\n{count} participants" for types, count in user_count.items()]
 
